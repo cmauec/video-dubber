@@ -1,4 +1,11 @@
-edge-tts
-google-genai
+# Dependencias comunes
 python-dotenv
 faster-whisper
+
+# Para dubbing_vertex.py
+google-cloud-aiplatform
+google-cloud-texttospeech
+
+# Para dubbing_gemini.py
+google-genai
+edge-tts
